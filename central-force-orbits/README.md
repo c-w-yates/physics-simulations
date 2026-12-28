@@ -16,6 +16,6 @@ Object-oriented 2D central-force simulator in Python comparing first-order expli
 
 ## Notes
 
-- Explicit Euler steadily injects energy and spirals outward, whereas symplectic DKD Leapfrog oscillates boundedly around the true energy by conserving a nearby shadow Hamiltonian.
-- Each Leapfrog kick evaluates a purely radial force at the midpoint position ($\mathbf{x}_{n+1/2} \times \mathbf{f} = 0$), preserving $L_z$ identically up to floating-point round-off.
-- Because $E = -\frac{1}{2}(0.64) = -0.32$ fixes the semi-major axis $a = A / (2E) = 25/16$, all 12 trajectories share the period $T = 2\pi \sqrt{m a^3 / |A|} \approx 12.27$ and refocus simultaneously at $\mathbf{x}_0$ each orbit.
+- Explicit Euler steadily gains energy and spirals outward, whereas DKD Leapfrog keeps the total energy error bounded around the starting value over all four orbits.
+- Each Leapfrog kick evaluates a purely radial force at the midpoint position ($\mathbf{x}_{n+1/2} \times \mathbf{f} = 0$), preserving $L_z$ up to floating-point round-off.
+- Since all 12 orbits start at $r_0 = 2.5$ with speed $v_0 = 0.4$, they share $E = 0.08 - 0.40 = -0.32$, semi-major axis $a = A/(2E) = 25/16$, and period $T = 2\pi\sqrt{m a^3 / |A|} \approx 12.27$, refocusing at $\mathbf{x}_0$ after each orbit.
