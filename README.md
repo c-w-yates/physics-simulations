@@ -1,13 +1,13 @@
 # Physics Simulations
 
-Selected numerical physics simulations written in Python (`NumPy`, `Matplotlib`), originally developed as extended projects for Part IB Physics (*Introduction to Computing*, Cavendish Laboratory, University of Cambridge).
+Selected numerical physics simulations written in Python (`NumPy`, `Matplotlib`), originally developed as computing projects for Part IB Physics (*Introduction to Computing*, Cavendish Laboratory, University of Cambridge).
 
 ## Projects
 
 | Project | Method | Key Physics |
 | :--- | :--- | :--- |
 | [`central-force-orbits/`](central-force-orbits/) | Explicit Euler vs. symplectic Drift–Kick–Drift Leapfrog | Energy drift, exact angular-momentum conservation, and Keplerian period degeneracy |
-| [`1d-hard-spheres/`](1d-hard-spheres/) | Event-driven collision scheduling with inverse masses | Elastic impulses, machine-precision KE conservation, and discrete 3:1 mass-ratio billiard orbits |
+| [`1d-hard-spheres/`](1d-hard-spheres/) | Event-driven collision scheduling with inverse masses | Elastic impulses, machine-precision KE conservation, and discrete 3:1 mass-ratio billiard mapping |
 
 ## Preview
 
