@@ -16,11 +16,3 @@ Selected numerical physics simulations written in Python (`NumPy`, `Matplotlib`)
 
 ### 1D Elastic Hard-Sphere Simulation
 ![1D hard-sphere diagnostics and relative KE drift](1d-hard-spheres/figures/collision_diagnostics.png)
-
-## Quick Start
-
-```bash
-pip install numpy matplotlib pillow
-python central-force-orbits/orbits.py
-python 1d-hard-spheres/hard_spheres.py
-```
