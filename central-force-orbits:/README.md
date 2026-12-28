@@ -10,9 +10,9 @@ Object-oriented 2D central-force simulator in Python comparing first-order expli
 
 ## Results
 
-![Euler vs Leapfrog diagnostics](figures/integrator_comparison.png)
+![Euler vs Leapfrog diagnostics](figures:/integrator_comparison.png)
 
-![Equal-energy Keplerian refocusing animation](figures/equal_energy_ensemble.gif)
+![Equal-energy Keplerian refocusing animation](figures:/equal_energy_ensemble.gif)
 
 ## Key Takeaways
 
